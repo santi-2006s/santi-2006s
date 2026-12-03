@@ -20,18 +20,17 @@
 
 ### 🚀 Tech Stack & Tools
 
-**Languages**
 <p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,cpp,c,ts,js,mysql,postgres,mongodb&theme=dark" />
-  </a>
-</p>
-
-**Frameworks, Data & DevOps**
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=pytorch,sklearn,nextjs,react,nodejs,express,nestjs,flask,prisma,redis,docker,gcp,git,linux,neovim&theme=dark" />
-  </a>
+  <img alt="Python" src="https://img.shields.io/badge/Python-303446?style=flat-square&amp;logo=python&amp;logoColor=FFD343">
+  <img alt="Jupyter Notebook" src="https://img.shields.io/badge/Jupyter-303446?style=flat-square&amp;logo=jupyter&amp;logoColor=F37626">
+  <img alt="Polars" src="https://img.shields.io/badge/Polars-303446?style=flat-square&amp;logo=polars&amp;logoColor=8CAAEE">
+  <img alt="pandas" src="https://img.shields.io/badge/pandas-303446?style=flat-square&amp;logo=pandas&amp;logoColor=BABBf1">
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-303446?style=flat-square&amp;logo=numpy&amp;logoColor=99D1DB">
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-303446?style=flat-square&amp;logo=scikitlearn&amp;logoColor=F7931E">
+  <img alt="LightGBM" src="https://img.shields.io/badge/LightGBM-303446?style=flat-square">
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-303446?style=flat-square&amp;logo=cplusplus&amp;logoColor=8CAAEE">
+  <img alt="NestJS" src="https://img.shields.io/badge/NestJS-303446?style=flat-square&amp;logo=nestjs&amp;logoColor=EA999C">
+  <img alt="Prisma" src="https://img.shields.io/badge/Prisma-303446?style=flat-square&amp;logo=prisma&amp;logoColor=CDD6F4">
 </p>
 
 ---
