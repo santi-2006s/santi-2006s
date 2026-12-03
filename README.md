@@ -20,18 +20,48 @@
 
 ### 🚀 Tech Stack & Tools
 
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-303446?style=flat-square&amp;logo=python&amp;logoColor=FFD343">
-  <img alt="Jupyter Notebook" src="https://img.shields.io/badge/Jupyter-303446?style=flat-square&amp;logo=jupyter&amp;logoColor=F37626">
-  <img alt="Polars" src="https://img.shields.io/badge/Polars-303446?style=flat-square&amp;logo=polars&amp;logoColor=8CAAEE">
-  <img alt="pandas" src="https://img.shields.io/badge/pandas-303446?style=flat-square&amp;logo=pandas&amp;logoColor=BABBf1">
-  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-303446?style=flat-square&amp;logo=numpy&amp;logoColor=99D1DB">
-  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-303446?style=flat-square&amp;logo=scikitlearn&amp;logoColor=F7931E">
-  <img alt="LightGBM" src="https://img.shields.io/badge/LightGBM-303446?style=flat-square">
-  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-303446?style=flat-square&amp;logo=cplusplus&amp;logoColor=8CAAEE">
-  <img alt="NestJS" src="https://img.shields.io/badge/NestJS-303446?style=flat-square&amp;logo=nestjs&amp;logoColor=EA999C">
-  <img alt="Prisma" src="https://img.shields.io/badge/Prisma-303446?style=flat-square&amp;logo=prisma&amp;logoColor=CDD6F4">
-</p>
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Data & Notebooks**
+
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter_Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Polars](https://img.shields.io/badge/Polars-0075FF?style=for-the-badge&logo=polars&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+
+**Machine Learning**
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=black)
+![LightGBM](https://img.shields.io/badge/LightGBM-287A3B?style=for-the-badge)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+
+**Backend & Web**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+
+**Databases**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-00684A?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+**Dev Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Neovim](https://img.shields.io/badge/Neovim-3D803E?style=for-the-badge&logo=neovim&logoColor=white)
 
 ---
 
