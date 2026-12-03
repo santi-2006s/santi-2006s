@@ -67,15 +67,14 @@
 
 ### 📊 GitHub Stats
 
-<div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=santi-2006s&show_icons=true&theme=catppuccin_frappe&hide_border=true&include_all_commits=true" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=santi-2006s&layout=compact&theme=catppuccin_frappe&hide_border=true&langs_count=8" />
-</div>
+<p align="center">
+  <img height="165" alt="GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=santi-2006s&amp;show_icons=true&amp;theme=catppuccin_frappe&amp;hide_border=true&amp;include_all_commits=true" />
+  <img height="165" alt="Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=santi-2006s&amp;layout=compact&amp;theme=catppuccin_frappe&amp;hide_border=true&amp;langs_count=8" />
+</p>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=santi-2006s&theme=catppuccin-frappe&hide_border=true" alt="GitHub Streak" />
-</div>
-
+<p align="center">
+  <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=santi-2006s&amp;theme=catppuccin-frappe&amp;hide_border=true" />
+</p>
 ---
 
 ### 📌 Featured Projects
